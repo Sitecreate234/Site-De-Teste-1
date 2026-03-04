@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste De Site</title>
+
+    <!-- Fonte moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f9fafc;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0a3d62;
+            color: #fff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.7;
+        }
+
+        .hero {
+            min-height: 90vh;
+            background: linear-gradient(120deg, #0a3d62, #3c6382);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+            animation: fadeIn 1.2s ease;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .hero button {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 30px;
+            background: #1e90ff;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background: #4da3ff;
+        }
+
+        section {
+            padding: 80px 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        section h3 {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 32px;
+            color: #0a3d62;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service-box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .service-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-box span {
+            font-size: 45px;
+        }
+
+        .contact form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact input, .contact textarea {
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .contact button {
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            background: #0a3d62;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact button:hover {
+            background: #3c6382;
+        }
+
+        footer {
+            background: #0a3d62;
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}    
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Teste De Site</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Sobre</a>
+        <a href="#services">Serviços</a>
+        <a href="#contact">Contato</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h2>Transformando Ideias em Soluções Digitais</h2>
+        <p>Inovação, confiança e profissionalismo para o seu negócio crescer.</p>
+        <button onclick="scrollToContact()">Entrar em Contato</button>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h3>Sobre Nós</h3>
+    <p>
+        A <strong>Teste De Site</strong> nasceu com o propósito de levar soluções digitais modernas, eficientes e inovadoras para empresas que desejam crescer no mundo online. Nossa missão é transformar ideias em projetos sólidos, com qualidade, transparência e compromisso.
+    </p>
+</section>
+
+<section id="services">
+    <h3>Nossos Serviços</h3>
+    <div class="services">
+        <div class="service-box">
+            <span>💻</span>
+            <h4>Desenvolvimento Web</h4>
+            <p>Sites modernos, rápidos e totalmente responsivos.</p>
+        </div>
+        <div class="service-box">
+            <span>🎨</span>
+            <h4>Design Criativo</h4>
+            <p>Interfaces bonitas, funcionais e focadas na experiência do usuário.</p>
+        </div>
+        <div class="service-box">
+            <span>🚀</span>
+            <h4>Otimização</h4>
+            <p>Melhor desempenho, velocidade e visibilidade online.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h3>Contato</h3>
+    <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea rows="4" placeholder="Sua mensagem"></textarea>
+        <button type="submit">Enviar Mensagem</button>
+    </form>
+
+    <p style="text-align:center; margin-top:20px;">
+        📍 Rua 123 - 2026, Jardim Teste, Testelópolis<br>
+        📞 (XX) XXXXX-XXXX
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 - Teste De Site | Todos os direitos reservados.</p>
+</footer>
+
+<script>
+    function scrollToContact(){
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
